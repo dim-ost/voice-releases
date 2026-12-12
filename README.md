@@ -1,107 +1,75 @@
 <p align="center">
   <a href="https://voice-chat.ru">
-    <img src="assets/voice-hero.png" width="100%" alt="Voice — комната, где все свои. Голос, чат, игры и музыка. voice-chat.ru" />
+    <img src="assets/voice-hero.png" width="100%" alt="Voice — бесплатный голосовой чат и аналог Discord без VPN. Голос, 1440p 60 FPS, VST3, кино и игры · voice-chat.ru" />
   </a>
 </p>
 
-<h1 align="center">Voice — ближе, даже издалека</h1>
+<h1 align="center">Voice 2.0 — бесплатный голосовой чат и аналог Discord без VPN</h1>
 
 <p align="center">
-  Своя компания. Свои разговоры. Свой Voice.<br />
-  Голосовой чат для друзей и сообществ — в браузере, на компьютере и телефоне.
+  Голосовые и текстовые каналы, демонстрация экрана <strong>до 1440p 60 FPS со звуком без эха</strong>, шумоподавление <strong>ZeroNoise</strong>, нативные <strong>VST3/AU-плагины</strong>, совместный просмотр и игры прямо в звонке.<br />
+  Работает в России напрямую — в браузере и через лёгкое десктопное приложение на Rust (<strong>~1,2 МБ на Windows</strong>).
 </p>
 
 <p align="center">
   <a href="https://voice-chat.ru"><strong>voice-chat.ru</strong></a> ·
   <a href="https://voice-chat.ru/@me"><strong>Открыть в браузере</strong></a> ·
-  <a href="https://voice-chat.ru/download"><strong>Скачать Voice</strong></a>
+  <a href="https://voice-chat.ru/download"><strong>Скачать Voice 2.0</strong></a> ·
+  <a href="https://voice-chat.ru/features/sravnenie-analogov-discord"><strong>Сравнение аналогов Discord</strong></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/dim-ost/voice-releases/releases/latest"><img src="https://img.shields.io/github/v/release/dim-ost/voice-releases?style=flat&color=5b3cff&labelColor=16112e&label=Voice" alt="Последний релиз Voice" /></a>
-  <a href="https://voice-chat.ru/download"><img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-16112e?style=flat" alt="Windows, macOS и Linux" /></a>
+  <a href="https://voice-chat.ru/download"><img src="https://img.shields.io/badge/Windows%20(Rust%20~1.2%20MB)%20%C2%B7%20macOS%20%C2%B7%20Linux-16112e?style=flat" alt="Windows, macOS и Linux" /></a>
   <a href="https://voice-chat.ru/download"><img src="https://img.shields.io/badge/Android%20%C2%B7%20iOS%20%C2%B7%20Web-16112e?style=flat" alt="Android, iOS и браузер" /></a>
+  <a href="https://t.me/MyVoiceChatRu"><img src="https://img.shields.io/badge/Telegram-@MyVoiceChatRu-26A5E4?style=flat" alt="Telegram Voice" /></a>
 </p>
 
 ---
 
-## Место, куда хочется вернуться
+## Почему переходят на Voice 2.0
 
-Зайти после учёбы. Собрать команду на вечер. Обсудить день, показать экран или остаться в голосовом, пока каждый занимается своим. В Voice у вашей компании есть своё место.
-
-**Основные возможности доступны бесплатно.** Начните в браузере, а приложение установите, когда понадобятся оверлей, глобальные горячие клавиши и удобный доступ с рабочего стола.
+| Возможность | **Voice** | Discord (бесплатный) | TeamSpeak |
+| --- | --- | --- | --- |
+| Работа в России без VPN | **Да, напрямую** | Нужны обходы / VPN | Зависит от сервера |
+| Демонстрация экрана 1440p 60 FPS со звуком | **Бесплатно, без эха** | 720p 30 FPS (выше — Nitro) | Нет встроенной |
+| Шумоподавление и обработка микрофона | **ZeroNoise + нативные VST3 / AU** | Krisp (без VST3) | Базовый фильтр |
+| Вес клиента для Windows | **~1,2 МБ (Rust)** | 100+ МБ (Electron) | ~80 МБ |
+| Вход по ссылке в браузере без установки | **Полный доступ** | Ограниченно | Нет |
+| Совместное кино и игры в канале | **Rutube, VK Видео, аниме, Мафия, Крокодил, Шахматы** | Частично | Нет |
+| Перенос структуры сервера из Discord | **Встроенный импорт** | — | Нет |
 
 <a href="https://voice-chat.ru/features"><img src="assets/voice-chat.webp" width="100%" alt="Интерфейс Voice: сервер «Вечерний созвон», текстовый чат, каналы и участники" /></a>
 
 <p align="center"><sub>Интерфейс Voice с демонстрационными данными.</sub></p>
 
-## Больше поводов быть вместе
+## Ключевые возможности
 
-- **Разговаривайте.** Голосовые каналы, личные звонки, видео и шумоподавление — чтобы слышать друг друга.
-- **Собирайте сообщество.** Свои серверы, текстовые каналы, роли, права доступа и приглашения для друзей.
-- **Показывайте.** Демонстрация экрана для совместной работы, игр и разговоров по ходу дела.
-- **Играйте и смотрите.** Шахматы, Морской бой, Крокодил и совместный просмотр прямо в голосовом канале.
-- **Слушайте музыку.** Делитесь настроением и находите саундтрек для общего вечера.
-- **Выражайте себя.** Настраивайте профиль, создавайте оформления в студии и открывайте работы авторов в маркете.
+- **[Аналог Discord без VPN](https://voice-chat.ru/features/analog-discord-bez-vpn)** — серверы, категории, текстовые и голосовые каналы, роли, права доступа и [перенос структуры сервера из Discord](https://voice-chat.ru/features/discord-alternative).
+- **[Голосовой чат для игр на ПК](https://voice-chat.ru/features/golosovoy-chat-dlya-igr)** — лёгкий клиент на Rust (~1,2 МБ на Windows), Про-режим, [оверлей поверх игр](https://voice-chat.ru/features/overlay-poverh-igry) и глобальные горячие клавиши без просадки FPS в CS2, Dota 2, Valorant и Rust.
+- **[Демонстрация экрана 1440p 60 FPS](https://voice-chat.ru/features/demonstraciya-ekrana)** — аппаратный захват экрана/окна со звуком игры без эха, зум деталей и удалённое управление с подтверждением — полностью бесплатно.
+- **[Шумоподавление ZeroNoise и VST3/AU](https://voice-chat.ru/features/shumopodavlenie-i-vst)** — нейросетевой фильтр против механической клавиатуры и нативная цепочка VST3/AU-плагинов (EQ, компрессор, гейт) без виртуальных кабелей.
+- **[Совместный просмотр](https://voice-chat.ru/features/watch-together) и [игры в канале](https://voice-chat.ru/features/games)** — синхронный плеер (Rutube, VK Видео, аниме, свой файл), общая очередь музыки, Мафия, Крокодил, Шпион, Шахматы и Морской бой.
+- **[Голосовой чат в браузере](https://voice-chat.ru/features/voice-chat-v-brauzere)** — друзья могут зайти по одной ссылке без установки программ.
 
 <p align="center">
   <img src="assets/voice-chess.webp" width="49%" alt="Шахматы в голосовом канале Voice" />
   <img src="assets/voice-watch.webp" width="49%" alt="Совместный просмотр видео в Voice" />
 </p>
 
-<p align="center"><sub>Игры и совместный просмотр · интерфейс с демонстрационными данными.</sub></p>
+## Скачать официальные приложения
 
-[Посмотреть все возможности →](https://voice-chat.ru/features)
+- **Windows 10 / 11 (x64)** — установщик `.exe` (~1,2 МБ, Rust, Про-режим, VST3, DXGI 60 FPS): [страница скачивания](https://voice-chat.ru/download#install-windows) или [последний релиз](https://github.com/dim-ost/voice-releases/releases/latest)
+- **macOS (Apple Silicon / Intel)** — образ `.dmg` (поддержка AudioUnit и VST3): [скачать для macOS](https://voice-chat.ru/download#install-mac)
+- **Linux (x86_64)** — `.AppImage` и `.deb`: [скачать для Linux](https://voice-chat.ru/download#install-linux)
+- **Android** — `.apk`: [скачать для Android](https://voice-chat.ru/download#install-android)
+- **iPhone / iPad** — веб-приложение (PWA) на экран «Домой» и `.ipa`: [инструкция для iOS](https://voice-chat.ru/download#install-ios)
 
-## Начните с первого «привет»
+## Полезные ссылки
 
-1. [Откройте Voice в браузере](https://voice-chat.ru/@me) и создайте аккаунт.
-2. Создайте свой сервер или присоединитесь к друзьям по приглашению.
-3. Зайдите в голосовую комнату — компания уже рядом.
-
-Один аккаунт работает на разных устройствах. Доступность отдельных функций зависит от платформы и версии приложения.
-
-## Скачать Voice
-
-**[Выбрать версию для своего устройства →](https://voice-chat.ru/download)**
-
-На сайте собраны актуальные приложения и инструкции по установке. Если выбираете файлы на GitHub, учитывайте, что приложения для компьютера и телефона могут выходить в разных релизах.
-
-- **Windows:** установщик `Voice-Setup-<версия>.exe`; доступны также отдельные сборки x64 и ARM64.
-- **macOS:** `.dmg` с `mac-arm64` для Apple Silicon или `mac-x64` для Intel. Перетащите Voice в «Программы».
-- **Linux:** `.AppImage` для x86_64 или ARM64. Разрешите запуск файла как программы.
-- **Android:** `.apk` из актуального мобильного релиза. Разрешите установку из выбранного источника, когда Android запросит.
-- **iPhone и iPad:** откройте [веб-версию](https://voice-chat.ru/@me) в Safari и выберите «Поделиться» → «На экран „Домой“». Для самостоятельной установки доступен неподписанный `.ipa`; потребуется подходящий способ подписи и установки, например AltStore или SideStore. Распространение через App Store пока не предусмотрено.
-- **Браузер:** [voice-chat.ru/@me](https://voice-chat.ru/@me) — без установки.
-
-[Последний релиз для компьютера](https://github.com/dim-ost/voice-releases/releases/latest) · [Все релизы, включая мобильные](https://github.com/dim-ost/voice-releases/releases)
-
-<details>
-<summary><strong>Установка и обновления: полезные детали</strong></summary>
-
-Приложение для компьютера проверяет обновления и предлагает установить новую версию. Веб-версия обновляется на стороне сервиса. Для мобильных приложений используйте актуальную сборку со [страницы скачивания](https://voice-chat.ru/download).
-
-В GitHub Releases выбирайте установщик своей системы. Файлы `latest*.yml`, `latest-mac-patch.json`, `*.blockmap` и `*-patch.tar.gz` обслуживают автообновление; вручную устанавливать их не нужно.
-
-**macOS:** при первом запуске неподписанной сборки система может показать предупреждение о разработчике. Инструкция для текущей версии системы — на [странице установки](https://voice-chat.ru/download#install-mac).
-
-**Linux:** сделать AppImage исполняемым можно через свойства файла или командой `chmod +x Voice-*.AppImage`. На Wayland возможности глобальных горячих клавиш ограничены.
-
-**Разрешения:** для звонков нужен доступ к микрофону; для видеосвязи — к камере; для демонстрации экрана macOS запрашивает разрешение «Запись экрана».
-
-</details>
-
-## Помощь и новые возможности
-
-- [Документация и начало работы](https://voice-chat.ru/docs) — настройка Voice, каналов и звонков.
-- [Ответы на частые вопросы](https://voice-chat.ru/docs/faq) и [контакты проекта](https://voice-chat.ru/about).
-- [Портал разработчика](https://dev.voice-chat.ru) — боты, вебхуки, приложения и Voice ID.
-- [Поддержать Voice](https://voice-chat.ru/donate).
-
-Этот репозиторий — официальная площадка установщиков и автообновлений Voice. Исходный код платформы разрабатывается в закрытом репозитории и здесь не публикуется.
-
-<p align="center">
-  <a href="https://voice-chat.ru"><img src="assets/voice-together.png" width="100%" alt="Свои уже ждут. Один аккаунт. Вся компания. Открыть voice-chat.ru" /></a>
-</p>
-
-<p align="center"><strong><a href="https://voice-chat.ru">voice-chat.ru</a></strong> · Восторг Войс / Vostorg.Voice</p>
+- Официальный сайт: [https://voice-chat.ru](https://voice-chat.ru)
+- Сравнение аналогов Discord в 2026 году: [https://voice-chat.ru/features/sravnenie-analogov-discord](https://voice-chat.ru/features/sravnenie-analogov-discord)
+- Документация и FAQ: [https://voice-chat.ru/docs](https://voice-chat.ru/docs)
+- Портал разработчиков (боты, вебхуки, Voice ID): [https://dev.voice-chat.ru](https://dev.voice-chat.ru)
+- Telegram-канал: [https://t.me/MyVoiceChatRu](https://t.me/MyVoiceChatRu)
+- Разработано в [Vostorg](https://vostorg.tech/)
